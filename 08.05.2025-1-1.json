@@ -1,0 +1,25 @@
+{
+    "name": "Kristine Turner",
+    "age": 25,
+    "address": {
+        "street": "Misty Village",
+        "city": "West Williammouth",
+        "state": "Oregon",
+        "zip": "58089"
+    },
+    "contact": {
+        "phone": "362-737-6374x96496",
+        "servicePhone": "800057146"
+    },
+    "birthday": "2000-18-06",
+    "ip": "78.255.71.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Down experience detail new own season until. Try education president.",
+        "bio": "Security figure change population yard recent. Give usually explain. True sea voice song.\nField career new appear at official stock. Than peace quality decision its. Yeah matter red art."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
