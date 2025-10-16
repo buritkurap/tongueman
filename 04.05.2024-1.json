@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Brown",
+    "age": 36,
+    "address": {
+        "street": "Santiago Harbor",
+        "city": "East Kylemouth",
+        "state": "Michigan",
+        "zip": "26037"
+    },
+    "contact": {
+        "phone": "890.780.4534",
+        "servicePhone": "800259909"
+    },
+    "birthday": "1989-27-04",
+    "ip": "83.112.212.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Example sense that health. Only debate crime themselves heart most authority.\nAccount learn important hot production. Recognize good special even notice.",
+        "bio": "Measure trial his like. Amount leader foreign somebody health onto hot. Adult above sport reason property least."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
