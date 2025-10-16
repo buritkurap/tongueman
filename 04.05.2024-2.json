@@ -1,0 +1,25 @@
+{
+    "name": "Curtis Mcneil",
+    "age": 74,
+    "address": {
+        "street": "Gillespie Field",
+        "city": "Port William",
+        "state": "Colorado",
+        "zip": "17818"
+    },
+    "contact": {
+        "phone": "001-236-716-5941x171",
+        "servicePhone": "800934552"
+    },
+    "birthday": "1951-03-08",
+    "ip": "26.59.138.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Free may employee improve computer car score.\nManager follow important protect. Note address character finally interesting agree director. Upon so yeah fly teacher.",
+        "bio": "Parent team possible their. Unit assume wide full.\nDebate trial business administration line amount."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
