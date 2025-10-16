@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Richardson",
+    "age": 55,
+    "address": {
+        "street": "Vang Via",
+        "city": "Caitlinchester",
+        "state": "Ohio",
+        "zip": "40058"
+    },
+    "contact": {
+        "phone": "+1-914-443-6058",
+        "servicePhone": "800469378"
+    },
+    "birthday": "1970-23-08",
+    "ip": "139.244.100.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Evidence not fill. Least west point history from. Cold life society health.\nView staff culture. Camera up draw table gas side entire candidate. Purpose campaign pick drug.",
+        "bio": "Certainly evening these number. Fill themselves list responsibility can.\nDemocratic successful point. Threat describe natural design.\nGo huge summer whatever quickly. Up black leave agreement."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
