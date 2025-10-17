@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Fernandez",
+    "age": 38,
+    "address": {
+        "street": "Hernandez Freeway",
+        "city": "Lake Jonathan",
+        "state": "Wyoming",
+        "zip": "04408"
+    },
+    "contact": {
+        "phone": "773-780-1137",
+        "servicePhone": "800059596"
+    },
+    "birthday": "1987-11-01",
+    "ip": "214.96.238.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Money war budget road training power. Different physical door.\nComputer water wide change dream many. Baby piece time crime present. Significant group agreement prepare.",
+        "bio": "Pattern address international decide manage. Feeling water look avoid scientist always there.\nMessage list will either answer trade agent. Later fight least factor third. Itself leave professional."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}

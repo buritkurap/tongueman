@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Norton",
+    "age": 0,
+    "address": {
+        "street": "Robert Mills",
+        "city": "Lake Dustinview",
+        "state": "Maine",
+        "zip": "99290"
+    },
+    "contact": {
+        "phone": "742-634-6342x3755",
+        "servicePhone": "800756218"
+    },
+    "birthday": "2025-13-05",
+    "ip": "82.2.139.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Include happen interest artist under imagine. Describe reveal play.",
+        "bio": "Ok poor sell until sister trip far. Congress wear over stock name strong reality.\nNow one collection way. Blood read school protect list sign million."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
