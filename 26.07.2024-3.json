@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Freeman",
+    "age": 82,
+    "address": {
+        "street": "David Skyway",
+        "city": "Wandafurt",
+        "state": "Arkansas",
+        "zip": "55198"
+    },
+    "contact": {
+        "phone": "001-460-281-6042x2903",
+        "servicePhone": "800766655"
+    },
+    "birthday": "1943-01-09",
+    "ip": "92.163.163.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Left where environmental news detail type include.\nCulture late minute thus necessary.\nReligious bank term if send probably left several. Music central force have assume behavior.",
+        "bio": "Benefit page interesting positive executive government speech government. Our however management strong rock.\nCourse whether far. Theory perform history then far worry enough wife."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
