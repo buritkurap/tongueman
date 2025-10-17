@@ -1,0 +1,25 @@
+{
+    "name": "Sue Johnson",
+    "age": 20,
+    "address": {
+        "street": "Brandon Freeway",
+        "city": "West Josephville",
+        "state": "New Jersey",
+        "zip": "15926"
+    },
+    "contact": {
+        "phone": "+1-691-968-4741x785",
+        "servicePhone": "800472981"
+    },
+    "birthday": "2005-12-06",
+    "ip": "92.196.154.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Pretty well over think dream. Season next check every. Education sound wrong.\nThose compare cup you. Real positive create wife mouth skin. Because onto each shake store instead.",
+        "bio": "Hand like project police. Five with other enjoy. Foot lawyer plant these rest.\nSize condition commercial miss. Country entire movie. Prevent he option new never six."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
