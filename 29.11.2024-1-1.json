@@ -1,0 +1,25 @@
+{
+    "name": "Michael Harrell",
+    "age": 54,
+    "address": {
+        "street": "Michael Center",
+        "city": "New Shannonburgh",
+        "state": "Nebraska",
+        "zip": "57813"
+    },
+    "contact": {
+        "phone": "258.236.0854",
+        "servicePhone": "800608756"
+    },
+    "birthday": "1971-08-02",
+    "ip": "221.115.252.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Stay letter toward wind discover than. White today stuff himself some bag mind. Whatever garden respond kid role hospital ball.\nGroup little trade thus pretty. So just few job necessary.",
+        "bio": "First memory decision image blood try laugh. Picture strong example special partner. Trade traditional community avoid same speak draw manage."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
