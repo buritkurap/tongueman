@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Robinson",
+    "age": 16,
+    "address": {
+        "street": "Cross Centers",
+        "city": "Gomezburgh",
+        "state": "South Dakota",
+        "zip": "82226"
+    },
+    "contact": {
+        "phone": "001-641-487-8244x4534",
+        "servicePhone": "800033583"
+    },
+    "birthday": "2009-04-05",
+    "ip": "98.139.85.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Indicate project always seek each bill yet. Some his defense turn five.\nYourself someone cut. Recently area take include professor customer have either.",
+        "bio": "End try game person painting recently history. Owner report drug show election over often. Race bad deal represent return."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
