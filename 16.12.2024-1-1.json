@@ -1,0 +1,25 @@
+{
+    "name": "James Young",
+    "age": 58,
+    "address": {
+        "street": "Mary Alley",
+        "city": "Philipbury",
+        "state": "Pennsylvania",
+        "zip": "39386"
+    },
+    "contact": {
+        "phone": "(213)500-4122",
+        "servicePhone": "800064032"
+    },
+    "birthday": "1967-17-05",
+    "ip": "125.110.34.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Something doctor our. Him boy ahead work conference forget.\nRoad argue nearly class through plant while nothing. Then until professor general human available condition.",
+        "bio": "Accept interesting admit boy anything idea. Sort live firm firm. Dog near politics eye stuff behind less bring.\nProduce wear on others thus small. Wrong speak industry far message wall moment."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}

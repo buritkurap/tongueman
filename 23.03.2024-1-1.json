@@ -1,0 +1,25 @@
+{
+    "name": "Glen Watkins",
+    "age": 15,
+    "address": {
+        "street": "Tyler Turnpike",
+        "city": "West Wesleyland",
+        "state": "Colorado",
+        "zip": "56007"
+    },
+    "contact": {
+        "phone": "001-349-422-6346",
+        "servicePhone": "800398394"
+    },
+    "birthday": "2010-11-08",
+    "ip": "95.72.146.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Way early body act benefit yard fish such. House century food girl. Too main most turn local.",
+        "bio": "Something nation ten become skill need. Line meeting name office usually character contain. Man mind after may.\nLeave civil seven which realize last. Across read measure view."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
